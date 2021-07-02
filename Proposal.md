@@ -2,24 +2,47 @@
 ## Experience 
 The player will feel duty-bound during the game. A crisis happens and the player will take the role of being a leader, tring to use limited critical resources to save the areas.
 ## Mechanical 
+Features with `*` are advanced, meaning that it may apparently increase the complexty of the game, which is provided to decision makers of silverFocs team to decide and choose.
+
+### Noun explanation
+The deatail may be changed to fit the story.
+- area : the minimum unit of places the player is responsible for. There are 5-15 areas that the player will be responsible for. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
+- CP : control points that will be used to judge the player. 
+    - Global (Same in every areas) : CT(citizen trust), OS(outer safety), ML(money left) ... (The player can use mods to add.)
+    - Local (Different in different areas) : CS(citizen savings), CZ(citizen freedom), AS (area safety), PP(population), DA(danger) ... (The player can use mods to add.)
+- CR ：critical resourses that can move from one area to another area that can affect CP.
+    - Scientist : reduce ML, reduce DA, increase AS, increase CT
+    - Doctor : reduce DA, increase CT, increase PP
+    - Industrial products : reduce CS, increase CZ, increase DA
+    - Foods : reduce ML, increase AS ,increase PP
+    - Military : reduce ML, increase CT, increase OS
+    - Traffic : spread Local CP to linked areas, increase DA
+    - Mine : increase ML, increase DA, increase CS
+    - Police : reduce the spread of DA *
+    - Sin : reduce all local CP but DA, increase no local CP but DA , spread all local CP (controlled by the computer rather than the player) * 
+    - ... (The player can use mods to add.)
+
+
 ### Runing
-The winning or losing will be linked to several attrs like people, money. 
-Some attrs are global while some attrs are local (various in different areas).
-The player can move different critical resources(CR) to different areas. Each CR have unique effect on attrs.
-The basic effect are:
-1. Add one or two attr(s) and reduce one two attr(s).
-2. Spread one attr of one area to all the linked areas.
-3. Add one or two attr(s).
-4. Reduce one or two attr(s).
-
-More advanced (may be to complex for this game)
-5. A auto move CR (having the above effect to ban the player from moving)
-6. Ban the spread of 2 .
+- Win if DA is zero, lose if any other CP is zero .
+- The player can move CR to different areas.
+- CP will be updated every tick based on 1) CR, 2) CP
+    - 1) The effect of CR:
+        - Add CP and reduce CP.
+        - Spread CP to all the linked areas.
+        - Add CP.
+        - Reduce CP.
+        - Ban the spread of 2 .*
+    - 2) The effect of CP:
+        - ML increase related to CS and PP.
+        - AS and DA will effect each other.
+        - Low CZ increase AS.
+        - High CT increase OS. And vice versa.
+        - ... (The player can use mods to add.)*
+- CR can be upgraded.*
 ### Mods
-The speed of adding, reducing, spreading is linked with one related attr (For example,the more people, the faster it will add.) , time and the CR(more advanced: A upgrade system will be applied).
-
-The list of CR comes from 2 source: 
-1. The default providing.(i.e. We, Three 2 One set the name and effect of the CR).
-2. The community of the game can make mods, adding their dream CRs.
+All CP and CR are loaded by mod file. Both the assets made by Three 2 One and the assets made by community. Advantage: Divide the logic part and story part, reduce the difficulty of developing.
 ### Saving
-A saving is provided through a json file.
+A saving is provided through a json file. No encryption will applied on it because anti-cheating is not quite important in this stand-alone game.
+
+Both Mods and Saving are developed with file package.
