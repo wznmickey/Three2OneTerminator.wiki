@@ -14,11 +14,11 @@ The basic effect are:
 More advanced (may be to complex for this game)
 5. A auto move CR (having the above effect to ban the player from moving)
 6. Ban the spread of 2 .
-## Mods
+### Mods
 The speed of adding, reducing, spreading is linked with one related attr (For example,the more people, the faster it will add.) , time and the CR(more advanced: A upgrade system will be applied).
 
 The list of CR comes from 2 source: 
 1. The default providing.(i.e. We, Three 2 One set the name and effect of the CR).
 2. The community of the game can make mods, adding their dream CRs.
-## Saving
+### Saving
 A saving is provided through a json file.
