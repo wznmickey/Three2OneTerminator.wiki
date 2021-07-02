@@ -11,6 +11,7 @@ The basic effect are:
 2. Spread one attr of one area to all the linked areas.
 3. Add one or two attr(s).
 4. Reduce one or two attr(s).
+
 More advanced (may be to complex for this game)
 5. A auto move CR (having the above effect to ban the player from moving)
 6. Ban the spread of 2 .
