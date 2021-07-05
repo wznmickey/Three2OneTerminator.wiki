@@ -41,6 +41,7 @@ The deatail may be changed to fit the story.
         - ... (The player can use mods to add.)*
 - CR can be upgraded.*
 - The CP showed on the screen will have around 10% error with the real CPs to increase the difficulties.*
+- A tutorial maybe necessary.*
 ### Mods
 All CP and CR are loaded by mod file. Both the assets made by Three 2 One and the assets made by community. Advantage: Divide the logic part and story part, reduce the difficulty of developing.
 ### Saving
