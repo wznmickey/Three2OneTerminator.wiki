@@ -9,17 +9,17 @@ The deatail may be changed to fit the story.
 - area : the minimum unit of places the player is responsible for. There are 5-15 areas that the player will be responsible for. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
 - CP : control points that will be used to judge the player. 
     - Global (Same in every areas) : CT(citizen trust), OS(outer safety), ML(money left) ... (The player can use mods to add.)
-    - Local (Different in different areas) : CS(citizen savings), CZ(citizen freedom), AS (area safety), PP(population), DA(danger) ... (The player can use mods to add.)
+    - Local (Different in different areas) : CS(citizen savings), CZ(citizen freedom), AS (area safety), PP(population), IR(infection rate) ... (The player can use mods to add.)
 - CR ：critical resourses that can move from one area to another area that can affect CP.
-    - Scientist : reduce ML, reduce DA, increase AS, increase CT
-    - Doctor : reduce DA, increase CT, increase PP
-    - Industrial products : reduce CS, increase CZ, increase DA
+    - Scientist : reduce ML, reduce IR, increase AS, increase CT
+    - Doctor : reduce IR, increase CT, increase PP
+    - Industrial products : reduce CS, increase CZ, increase IR
     - Foods : reduce ML, increase AS ,increase PP
     - Military : reduce ML, increase CT, increase OS
     - Traffic : spread Local CP to linked areas, increase DA
     - Mine : increase ML, increase DA, increase CS
     - Police : reduce the spread of DA *
-    - Sin : reduce all local CP but DA, increase no local CP but DA , spread all local CP (controlled by the computer rather than the player) * 
+    - Sin : reduce all local CP but IR, increase no local CP but IR , spread all local CP (controlled by the computer rather than the player) * 
     - ... (The player can use mods to add.)
 
 
@@ -46,3 +46,10 @@ All CP and CR are loaded by mod file. Both the assets made by Three 2 One and th
 A saving is provided through a json file. No encryption will applied on it because anti-cheating is not quite important in this stand-alone game.
 
 Both Mods and Saving are developed with file package.
+## Drawing
+Left part: The area.
+Right part: The CPs.
+When the user choose one area, the right part will show the local CPs and global CPs.
+The area will also have a color binded to the infection rate(IR).
+## Story
+A dangerous virus is coming. You, the leader of RDCP, must save your citizens by dispatching the resources.
