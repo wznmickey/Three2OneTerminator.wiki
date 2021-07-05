@@ -58,18 +58,14 @@ When the user choose one area, the right part will show the local CPs and global
 
 The area will also have a color binded to the infection rate(IR).
 ## Story
-A dangerous virus is coming. You, the leader of RDCP, must save your citizens by dispatching the resources. The RDCP have ${areas} areas. Also, other countries are focusing on you, willing to attach you.
+A dangerous virus is coming. The leader of RDCP died beacuase of that. You, the second in command, takes the role of being the leader of the country, must save your citizens by dispatching the resources. The RDCP have ${areas} areas. Also, other countries are focusing on you, willing to attach you.
 
 Luckily, you are not fighting alone. Your assistant keeps collecting the data of each areas and the whole country and processing them into several CPs. You can dispatch the resources based on those CPs. Different resources can affect different CPs. 
 
-Now see them and start to save your country. Do not let your citizen down.
+Thinking that, you fall asleep.
 
+It's the first morning of you being the leader. You go to your office, seeing that your assistant has put the general report. 
+First line, CT(citizen trust)."Oh, it is quickly decreasing.I must let my citizens believe us again."You say to yourself. Next line, OS(outer safety)"I know that."Other country also suffers the virus. To transfer the conflicts, some are designing to attack other countries. Then is ML(money left). Before, your were responible for economic jobs. You know that the enough money is quite important.
+The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase more ML and high CZ(citizen freedom) lead to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
 
-CT(citizen trust) : How your citizen believe you
-OS(outer safety) : Whether your neighbor country will attack you. 
-ML(money left) : How much money do you have. 
-CS(citizen savings) : How much money your citizen have. High CS will increase more ML.
-CZ(citizen freedom) : How they can move freely or not. High freedom lead to increasing of IR and reducing of AS. And vice versa.
-AS (area safety) : What is the total safety of an area. (for example: rob, stealing, disease) 
-PP(population) : How many people are there in the area. 
-IR(infection rate) : What is the infection rate of the city.
+Now start to save your country. Do not let your citizen down.
