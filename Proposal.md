@@ -40,6 +40,7 @@ The deatail may be changed to fit the story.
         - High CT increase OS. And vice versa.
         - ... (The player can use mods to add.)*
 - CR can be upgraded.*
+- The CP showed on the screen will have around 10% error with the real CPs to increase the difficulties.*
 ### Mods
 All CP and CR are loaded by mod file. Both the assets made by Three 2 One and the assets made by community. Advantage: Divide the logic part and story part, reduce the difficulty of developing.
 ### Saving
@@ -57,4 +58,8 @@ When the user choose one area, the right part will show the local CPs and global
 
 The area will also have a color binded to the infection rate(IR).
 ## Story
-A dangerous virus is coming. You, the leader of RDCP, must save your citizens by dispatching the resources.
+A dangerous virus is coming. You, the leader of RDCP, must save your citizens by dispatching the resources. The RDCP have ${areas} areas. Also, other countries are focusing on you, willing to attach you.
+
+Luckily, you are not fighting alone. Your assistant keeps collecting the data of each areas and the whole country and processing them into several CPs. You can dispatch the resources based on those CPs. Different resources can affect different CPs. 
+
+Now see them and start to save your country. Do not let your citizen down.
