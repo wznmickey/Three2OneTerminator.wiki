@@ -47,7 +47,7 @@ A saving is provided through a json file. No encryption will applied on it becau
 
 Both Mods and Saving are developed with file package.
 ## Drawing
-
+![picture.png](https://i.loli.net/2021/07/05/rozQE1GOXSC8tZ6.png)
 Left part: The area.
 
 Right part: The CPs.
