@@ -48,8 +48,11 @@ A saving is provided through a json file. No encryption will applied on it becau
 Both Mods and Saving are developed with file package.
 ## Drawing
 Left part: The area.
+
 Right part: The CPs.
+
 When the user choose one area, the right part will show the local CPs and global CPs.
+
 The area will also have a color binded to the infection rate(IR).
 ## Story
 A dangerous virus is coming. You, the leader of RDCP, must save your citizens by dispatching the resources.
