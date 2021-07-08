@@ -1,4 +1,4 @@
-# proposal
+# Proposal
 ## Experience 
 The player will feel duty-bound during the game. crisis happens and the players will take the role of a leader, tring to use limited critical resources to save the areas.
 ## Mechanical 
