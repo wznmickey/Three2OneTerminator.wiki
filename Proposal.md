@@ -69,4 +69,8 @@ It's the first morning of you being the leader. You go to your office, seeing th
 First line, CT(citizen trust)."Oh, it is quickly decreasing.I must let my citizens believe us again."You say to yourself. Next line, OS(outer safety)"I know that."Other country also suffers the virus. To transfer the conflicts, some are designing to attack other countries. Then is ML(money left). Before, your were responible for economic jobs. You know that the enough money is quite important.
 The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase more ML and high CZ(citizen freedom) lead to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
 
-Now start to save your country. Do not let your citizen down.
+Then it's your working time. While the virus are spreading in many RDCP areas, you must react as fast as possible to ban the virus from hurting people.
+
+Remember: Your mission is to keep the government first and second to save as much people as possible. So You may have to abandon some areas to keep the government or save people in other areas.  
+
+Now start to save your country. It's your show time. Do not let your citizen down.
