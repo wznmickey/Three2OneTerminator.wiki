@@ -8,9 +8,9 @@ Features with `*` are advanced, meaning that it may apparently add to the comple
 The details may be further changed to fit the story.
 - area : the minimum unit of places the player is responsible for. There are 5-15 areas for which the player will be responsible. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
 - CP : control points that will be used to judge the player. 
-    - Global (Same in every areas) : CT(citizen trust), ES(exterior safety), DM(disposable money) ... (The player can use mods to add.)
+    - Global (Same in every areas) : CT(citizen trust), ES(external safety), DM(disposable money) ... (The player can use mods to add.)
     - Local (Different in different areas) : CS(citizen savings), CF(citizen freedom), RS (regional safety), PP(population), IR(infection rate) ... (The player can use mods to add.)
-- CR ：critical resourses that can move from one area to another area that can affect CP.
+    - CR ：critical resourses that can move from one area to another area that can affect CP.
     - Scientist : reduce DM, reduce IR, increase RS, increase CT
     - Doctor : reduce IR, increase CT, increase PP
     - Foods : reduce DM, increase RS ,increase PP
@@ -64,15 +64,15 @@ Ring ring. It's time to get up. On your way to the office, you recalled what hap
 
 A dangerous virus came several days ago. The leader of the country died from the virus yesterday. You, second in command, took the role of the leader of the country today. Now it's your job to ensure the country's safety by dispatching the resources. 9 areas consist of the whole country. Also, CAK, the feud country next to your country, is planning an attack on your country.
 
-Upon your arrival at your office, you noticed the report on your desk. Luckily, you are not on your own. Your assistant keeps collecting data of each area accross the whole country and then process them into several CPs(Control Points). You can dispatch the resources based on those CPs. Different resources corresponds with different CPs. 
+Upon your arrival at your office, you noticed the report on your desk. Luckily, you are not on your own. Your assistant keeps collecting data of each area accross the whole country and then process them into several Control Points. You can dispatch the resources based on those CPs. Different resources corresponds with different Control Points. 
 
-The first file concerns global CPs.
+The first file concerns global Control Points.
 
-First line, CT(citizen trust)is decreasing, meaning that citizens are losing confidence in the government. Next line, ES(exterior safety): Intelligence shows that CAK is planning to steal the medical resources to cover their lack. Keep them from the land of the country.Third line,ML(money left). Money is important.
+First line, citizen trust is decreasing, meaning that citizens are losing confidence in the government. Next line, ES(external safety): Intelligence shows that CAK is planning to steal the medical resources to cover their lack. Keep them from the land of the country.Third line, DM(Disposable Money). Money is all.
 
-The following is the file introducing different areas and its local CPs. 
+The following is the file introducing different areas and its local Control Points. 
 
-However, there's no time for you to go through it all by yourself now under such urgent circumstances. Thus the assistant provides a map showing the basic infomation for you. And you can always click CP to get details.
+However, there's no time for you to go through it all by yourself now under such urgent circumstances. Thus the assistant provides a map showing the basic infomation for you. And you can always click Control point to get details. Generally, you might be prone to end up bankrupt if you acted too extravagant with your DM(Disposable Money) and a certain loss of CP(Control Points) may also lead to the threat on ES(External Safety). So you really have to find a perfect balance between all the requirements for governing a city to keep the infection rate under control.
 
 Start working now. Stop infections. Do not let your citizen down.
 
