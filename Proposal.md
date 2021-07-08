@@ -59,7 +59,10 @@ When the user choose one area, the right part will show the local CPs and global
 
 The area will also have a color binded to the infection rate(IR).
 ## Story
-A dangerous virus is coming. The leader of RDCP died beacuase of that. You, the second in command, takes the role of being the leader of the country, must save your citizens by dispatching the resources. The RDCP have ${areas} areas. Also, other countries are focusing on you, willing to attach you.
+
+Ring ring. It's time to get up. On your way to the office, you recalls what happened yesterday.
+
+A dangerous virus comes several days ago. The leader of the country died beacuase of that yesterday. You, the second in command, takes the role of being the leader of the country, must save your citizens by dispatching the resources. 9 areas consist of the whole country. Also,   the feud country, focusing on you, willing to attach you.
 
 Luckily, you are not fighting alone. Your assistant keeps collecting the data of each areas and the whole country and processing them into several CPs. You can dispatch the resources based on those CPs. Different resources can affect different CPs. 
 
