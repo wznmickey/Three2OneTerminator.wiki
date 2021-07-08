@@ -1,6 +1,6 @@
 # Proposal
 ## Experience 
-The player will feel duty-bound during the game. crisis happens and the player will take the role of being a leader, tring to use limited critical resources to save the areas.
+The player will feel duty-bound during the game. crisis happens and the players will take the role of being a leader, tring to use limited critical resources to save the areas.
 ## Mechanical 
 Features with `*` are advanced, meaning that it may apparently add to the complexty of the game, which is provided to decision makers of silverFocs team to decide and choose.
 
