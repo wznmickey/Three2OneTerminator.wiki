@@ -64,7 +64,7 @@ Ring ring. It's time to get up. On your way to the office, you recalled what hap
 
 A dangerous virus came several days ago. The leader of the country died from the virus yesterday. You, second in command, took the role of the leader of the country today. Now it's your job to ensure the country's safety by dispatching the resources. 9 areas consist of the whole country. Also, CAK, the feud country next to your country, is planning an attack on your country.
 
-Upon your arrival at your office, you noticed the report on your desk. Luckily, you are not fighting alone. Your assistant keeps collecting data of each area accross the whole country and then process them into several CPs(Control Points). You can dispatch the resources based on those CPs. Different resources corresponds with different CPs. 
+Upon your arrival at your office, you noticed the report on your desk. Luckily, you are not on your own. Your assistant keeps collecting data of each area accross the whole country and then process them into several CPs(Control Points). You can dispatch the resources based on those CPs. Different resources corresponds with different CPs. 
 
 The first file concerns global CPs.
 
