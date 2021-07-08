@@ -77,7 +77,7 @@ However, there's no time for you to go through it all by yourself now under such
 Start working now. Stop infections. Do not let your citizen down.
 
 
-### Tip
+### Hint
 
 1. When some area has high IR : Remember: Your mission is to maintain the stability of the government and to save as many people as possible. So You may have to abandon some areas strategically to keep the government or save people in other areas.  
 2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase DM and high CF(citizen freedom) leads to increasing of IR and reducing of Rs(regional safety) such as robbing, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
