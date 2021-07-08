@@ -6,14 +6,14 @@ Features with `*` are advanced, meaning that it may apparently add to the comple
 
 ### Noun explanation
 The details may be further changed to fit the story.
-- area : the minimum unit of places the player is responsible for. There are 5-15 areas that the player will be responsible for. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
+- area : the minimum unit of places the player is responsible for. There are 5-15 areas for which the player will be responsible. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
 - CP : control points that will be used to judge the player. 
     - Global (Same in every areas) : CT(citizen trust), ES(exterior safety), DM(disposable money) ... (The player can use mods to add.)
     - Local (Different in different areas) : CS(citizen savings), CF(citizen freedom), RS (regional safety), PP(population), IR(infection rate) ... (The player can use mods to add.)
 - CR ：critical resourses that can move from one area to another area that can affect CP.
     - Scientist : reduce DM, reduce IR, increase RS, increase CT
     - Doctor : reduce IR, increase CT, increase PP
-    - - Foods : reduce DM, increase RS ,increase PP
+    - Foods : reduce DM, increase RS ,increase PP
     - Military : reduce ML, increase CT, increase OS
     - Traffic : spread Local CP to linked areas, increase DA
     - Mine : increase ML, increase DA, increase CS
@@ -72,7 +72,7 @@ First line, CT(citizen trust)is decreasing, meaning that citizens are losing con
 
 The following is the file introducing different areas and its local CPs. 
 
-However, there's no time for you to go through it all by yourself now under such urgent circumstances. Thus the assistant provides a map showing the basic infomation for you. You can always click CP to get details.
+However, there's no time for you to go through it all by yourself now under such urgent circumstances. Thus the assistant provides a map showing the basic infomation for you. And you can always click CP to get details.
 
 Start working now. Stop infections. Do not let your citizen down.
 
@@ -80,5 +80,5 @@ Start working now. Stop infections. Do not let your citizen down.
 ### Tips
 
 1. When some area has high IR : Remember: Your mission is to keep the government first and second to save as much people as possible. So You may have to abandon some areas to keep the government or save people in other areas.  
-2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase DM and high CF(citizen freedom) lead to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
+2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase DM and high CF(citizen freedom) leads to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
 
