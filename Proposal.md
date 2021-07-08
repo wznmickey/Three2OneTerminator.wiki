@@ -8,13 +8,13 @@ Features with `*` are advanced, meaning that it may apparently increase the comp
 The deatail may be changed to fit the story.
 - area : the minimum unit of places the player is responsible for. There are 5-15 areas that the player will be responsible for. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
 - CP : control points that will be used to judge the player. 
-    - Global (Same in every areas) : CT(citizen trust), OS(outer safety), ML(money left) ... (The player can use mods to add.)
-    - Local (Different in different areas) : CS(citizen savings), CZ(citizen freedom), AS (area safety), PP(population), IR(infection rate) ... (The player can use mods to add.)
+    - Global (Same in every areas) : CT(citizen trust), ES(exterior safety), DM(disposable money) ... (The player can use mods to add.)
+    - Local (Different in different areas) : CS(citizen savings), CF(citizen freedom), RS (regional safety), PP(population), IR(infection rate) ... (The player can use mods to add.)
 - CR ：critical resourses that can move from one area to another area that can affect CP.
-    - Scientist : reduce ML, reduce IR, increase AS, increase CT
+    - Scientist : reduce DM, reduce IR, increase RS, increase CT
     - Doctor : reduce IR, increase CT, increase PP
-    - Industrial products : reduce CS, increase CZ, increase IR
-    - Foods : reduce ML, increase AS ,increase PP
+    - Industrial products : reduce CS, increase CF, increase IR
+    - Foods : reduce DM, increase RS ,increase PP
     - Military : reduce ML, increase CT, increase OS
     - Traffic : spread Local CP to linked areas, increase DA
     - Mine : increase ML, increase DA, increase CS
@@ -36,7 +36,7 @@ The deatail may be changed to fit the story.
     - 2) The effect of CP:
         - ML increase related to CS and PP.
         - AS and DA will effect each other.
-        - Low CZ increase AS.
+        - Low CF increase RS.
         - High CT increase OS. And vice versa.
         - ... (The player can use mods to add.)*
 - CR can be upgraded.*
@@ -60,19 +60,19 @@ When the user choose one area, the right part will show the local CPs and global
 The area will also have a color binded to the infection rate(IR).
 ## Story
 ### Main
-Ring ring. It's time to get up. On your way to the office, you recalls what happened yesterday.
+Ring ring. It's time to get up. On your way to the office, you recalled what happened yesterday.
 
-A dangerous virus comes several days ago. The leader of the country died beacuase of the virus yesterday. You, the second in command, starts to take the role of being the leader of the country today. Now it's your job to lead the country to safety by dispatching the resources. 9 areas consist of the whole country. Also, CAK, the feud country next to your country, is planning to attack you.
+A dangerous virus came several days ago. The leader of the country died from the virus yesterday. You, second in command, took the role of the leader of the country today. Now it's your job to ensure the country's safety by dispatching the resources. 9 areas consist of the whole country. Also, CAK, the feud country next to your country, is planning an attack on your country.
 
-Now you arrive your office. On the desk is the report. Luckily, you are not fighting alone. Your assistant keeps collecting the data of each areas and the whole country and processing them into several CPs. You can dispatch the resources based on those CPs. Different resources can affect different CPs. 
+Upon your arrival at your office, you noticed the report on your desk. Luckily, you are not fighting alone. Your assistant keeps collecting data of each area accross the whole country and then process them into several CPs(Control Points). You can dispatch the resources based on those CPs. Different resources corresponds with different CPs. 
 
 The first file is about global CPs.
 
-First line, CT(citizen trust)'s decreasing, meaning that citizens are losing confidence on the government. Next line, OS(outer safety): Intelligence shows that CAK is planning to steal the medical resources to cover their lack. Keep them from the land of the country.Third line,ML(money left). Money is important.
+First line, CT(citizen trust)is decreasing, meaning that citizens are losing confidence in the government. Next line, ES(exterior safety): Intelligence shows that CAK is planning to steal the medical resources to cover their lack. Keep them from the land of the country.Third line,ML(money left). Money is important.
 
 The following is the file introducing different areas and its local CPs. 
 
-However, it's too urgent to view all of them. The assistant provides a map showing the basic infomation for you. You can always click the the a CP to get details.
+However, there's no time for you to go through it all by yourself now under such urgent circumstances. Thus the assistant provides a map showing the basic infomation for you. You can always click CP to get details.
 
 Start working now. Stop infections. Do not let your citizen down.
 
@@ -80,5 +80,5 @@ Start working now. Stop infections. Do not let your citizen down.
 ### Tips
 
 1. When some area has high IR : Remember: Your mission is to keep the government first and second to save as much people as possible. So You may have to abandon some areas to keep the government or save people in other areas.  
-2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase more ML and high CZ(citizen freedom) lead to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
+2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase more DM and high CF(citizen freedom) lead to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
 
