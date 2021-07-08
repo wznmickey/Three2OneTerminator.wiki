@@ -5,7 +5,7 @@ The player will feel duty-bound during the game. crisis happens and the players 
 Features with `*` are advanced, meaning that it may apparently add to the complexty of the game, which is provided to decision makers of silverFocs team to decide and choose.
 
 ### Noun explanation
-The deatail may be changed to fit the story.
+The details may be further changed to fit the story.
 - area : the minimum unit of places the player is responsible for. There are 5-15 areas that the player will be responsible for. 9 areas in default. Different (or some) areas have different buff in CP and CR.*
 - CP : control points that will be used to judge the player. 
     - Global (Same in every areas) : CT(citizen trust), ES(exterior safety), DM(disposable money) ... (The player can use mods to add.)
