@@ -45,7 +45,7 @@ The details may be further changed to fit the story.
 ### Mods
 All CP and CR are loaded by mod file. Both the assets made by Three 2 One and the assets made by community. Advantage: Divide the logic part and story part, reduce the difficulty of developing.
 ### Saving
-A saving is provided through a json file. No encryption will applied on it because anti-cheating is not quite important in this stand-alone game.
+A saving is provided through a json file. No encryption will be applied because anti-cheating is not quite important in this stand-alone game.
 
 Both Mods and Saving are developed with file package.
 ## Drawing
@@ -79,6 +79,6 @@ Start working now. Stop infections. Do not let your citizen down.
 
 ### Tips
 
-1. When some area has high IR : Remember: Your mission is to keep the government first and second to save as much people as possible. So You may have to abandon some areas to keep the government or save people in other areas.  
-2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase DM and high CF(citizen freedom) leads to increasing of IR and reducing of AS(area safety) such as rob, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
+1. When some area has high IR : Remember: Your mission is to maintain the stability of the government and to save as many people as possible. So You may have to abandon some areas strategically to keep the government or save people in other areas.  
+2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase DM and high CF(citizen freedom) leads to increasing of IR and reducing of Rs(regional safety) such as robbing, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
 
