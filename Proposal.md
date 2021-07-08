@@ -13,11 +13,11 @@ The details may be further changed to fit the story.
 - CR ：critical resourses that can move from one area to another area that can affect CP.
     - Scientist : reduce DM, reduce IR, increase RS, increase CT
     - Doctor : reduce IR, increase CT, increase PP
-    - Industrial products : reduce CS, increase CF, increase IR
-    - Foods : reduce DM, increase RS ,increase PP
+    - - Foods : reduce DM, increase RS ,increase PP
     - Military : reduce ML, increase CT, increase OS
     - Traffic : spread Local CP to linked areas, increase DA
     - Mine : increase ML, increase DA, increase CS
+    - Industrial products : reduce CS, increase CF, increase IR
     - Police : reduce the spread of DA *
     - Sin : reduce all local CP but IR, increase no local CP but IR , spread all local CP (controlled by the computer rather than the player) * 
     - ... (The player can use mods to add.)
