@@ -66,7 +66,7 @@ A dangerous virus came several days ago. The leader of the country died from the
 
 Upon your arrival at your office, you noticed the report on your desk. Luckily, you are not fighting alone. Your assistant keeps collecting data of each area accross the whole country and then process them into several CPs(Control Points). You can dispatch the resources based on those CPs. Different resources corresponds with different CPs. 
 
-The first file is about global CPs.
+The first file concerns global CPs.
 
 First line, CT(citizen trust)is decreasing, meaning that citizens are losing confidence in the government. Next line, ES(exterior safety): Intelligence shows that CAK is planning to steal the medical resources to cover their lack. Keep them from the land of the country.Third line,ML(money left). Money is important.
 
