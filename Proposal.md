@@ -58,6 +58,9 @@ Right part: The CPs.
 When the user choose one area, the right part will show the local CPs and global CPs.
 
 The area will also have a color binded to the infection rate(IR).
+
+## Name
+Virus fighting
 ## Story
 ### Main
 Ring ring. It's time to get up. On your way to the office, you recalled what happened yesterday.
