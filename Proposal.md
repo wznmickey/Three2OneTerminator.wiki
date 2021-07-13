@@ -100,7 +100,7 @@ Start working now. Stop infections. Do not let your citizen down.
 1. When some area has high IR : Remember: Your mission is to maintain the stability of the government and to save as many people as possible. So You may have to abandon some areas strategically to keep the government or save people in other areas.  
 2. When the player click a certain CP: Show the detail of the CP. The following are the local CPs. They will effect each other. For example. High CS(citizen savings) will increase DM and high CF(citizen freedom) leads to increasing of IR and reducing of Rs(regional safety) such as robbing, stealing. Also, PP(population) and IR(infection rate) are what you need to focus on.
 
-## Game map
+## Roadmap
 
 ### General
 
@@ -109,7 +109,7 @@ Start working now. Stop infections. Do not let your citizen down.
 
 ### Milestone division
 
-The `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do in MVP. Then is `Game data-> Update CR`.
+In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do. Then is `Game data-> Update CR`.
 In Alpha part, the other part of gaming and debug.
 In Beta part, mods and saving part and debug.
 In RC and Final part, debug.
@@ -144,3 +144,24 @@ In CPdata
 - CP self effect
 
 Because the continuous of three Upper letter may confuse the meaning of CP data, the d is in lower.
+
+## Risk Assesment
+### File related features (mods,saves)
+Risk: Not well used elm to complete file operation
+Fallback plans1 : Use HTML input element as upload and HTML text as download.(Zining Wang have developing experience of HTML Dom before, so it may be easier than using file operation.)
+Fallback plans2 : Only provide several default config letting the player to choose.
+### CP related features 
+- Risk1: 
+    - Not have enough time to balance the effect of the action of CPs
+    - Fallback plans1 : Use less CPs to reduce the complexity of the balance.
+    - Fallback plans2 : Not balance them well, using difficulties or let player to input to solve the proble.
+- Risk2: 
+    - Some mechanical action with CP may be difficult to develop
+    - Fallback plans1 : Simplify the  mechanical action by letting each area independent more.
+    - Fallback plans2 : Remove some mechanical action.
+### Drawing features
+Risk: The whole viewing structure may be hard.(No one have well knowledge and genius experience in css and svg designing.)
+Fallback plans1: reduce the complexity of the viewing by reducing the area part drawing.
+Fallback plans2: Use default components rather then fancy components.
+Fallback plans3: Not doing self-fit viewing.
+
