@@ -2,9 +2,9 @@
 
 ## Time assign
 
-In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do. Then is `Game data-> Update CR`.(Before 15 July)
+In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do.(Before 15 July) Then is `Game data-> Update CR`.(Before 16 July)
 
-In Alpha part, the other part of gaming and debugging.(Before 16 July)
+In Alpha part, the other part of gaming and debugging.(Before 18 July)
 
 In Beta part, mods and saving part and debugging.(Before 23 July)
 
