@@ -159,14 +159,16 @@ Default config file: several kbs.
 ### Time assign
 In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do(Before 19 July). Then is `Game data-> Update CR`.(Before 20 July)
 
-In Alpha part, the other part of gaming and debug.(Before 22 July)
+In Alpha part, the other part of gaming and debugging.(Before 22 July)
 
-In Beta part, mods and saving part and debug.(Before 25 July)
+In Beta part, mods and saving part and debugging.(Before 25 July)
 
-In RC and Final part, debug.(Before the gameday & the start of summer break)
+In RC and Final part, debuggong.(Before the gameday & the start of summer break)
+
 ### Risk and fallback
+
 #### File related features (mods,saves)
-- Risk: Not well used elm to complete file operation
+- Risk: Not enough knowledge of elm to complete file operation
     - Fallback plans1 : Use HTML input element as upload and HTML text as download.(Zining Wang have developing experience of HTML Dom before, so it may be easier than using file operation.)
     - Fallback plans2 : Only provide several default config letting the player to choose.
 #### CP related features 
@@ -182,5 +184,5 @@ In RC and Final part, debug.(Before the gameday & the start of summer break)
 - Risk: The whole viewing structure may be hard.(No one have well knowledge and genius experience in css and svg designing.)
     - Fallback plans1: reduce the complexity of the viewing by reducing the area part drawing.
     - Fallback plans2: Use default components rather then fancy components.
-    - Fallback plans3: Not doing self-fit viewing.
+    - Fallback plans3: Omit self-fit viewing.
 
