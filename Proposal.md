@@ -147,9 +147,9 @@ Because the continuous of three Upper letter may confuse the meaning of CP data,
 
 ## Risk Assesment
 ### File related features (mods,saves)
-Risk: Not well used elm to complete file operation
-Fallback plans1 : Use HTML input element as upload and HTML text as download.(Zining Wang have developing experience of HTML Dom before, so it may be easier than using file operation.)
-Fallback plans2 : Only provide several default config letting the player to choose.
+- Risk: Not well used elm to complete file operation
+    - Fallback plans1 : Use HTML input element as upload and HTML text as download.(Zining Wang have developing experience of HTML Dom before, so it may be easier than using file operation.)
+    - Fallback plans2 : Only provide several default config letting the player to choose.
 ### CP related features 
 - Risk1: 
     - Not have enough time to balance the effect of the action of CPs
@@ -160,8 +160,8 @@ Fallback plans2 : Only provide several default config letting the player to choo
     - Fallback plans1 : Simplify the  mechanical action by letting each area independent more.
     - Fallback plans2 : Remove some mechanical action.
 ### Drawing features
-Risk: The whole viewing structure may be hard.(No one have well knowledge and genius experience in css and svg designing.)
-Fallback plans1: reduce the complexity of the viewing by reducing the area part drawing.
-Fallback plans2: Use default components rather then fancy components.
-Fallback plans3: Not doing self-fit viewing.
+- Risk: The whole viewing structure may be hard.(No one have well knowledge and genius experience in css and svg designing.)
+    - Fallback plans1: reduce the complexity of the viewing by reducing the area part drawing.
+    - Fallback plans2: Use default components rather then fancy components.
+    - Fallback plans3: Not doing self-fit viewing.
 
