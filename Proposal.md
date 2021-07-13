@@ -23,7 +23,7 @@ The details may be further changed to fit the story.
     - ... (The player can use mods to add.)
 
 
-### Runing
+### Running
 - Win if DA is zero, lose if any other CP is zero .
 - The player can move CR to different areas.
 - CP will be updated every tick based on 1) CR, 2) CP
