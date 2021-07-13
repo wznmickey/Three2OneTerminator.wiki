@@ -73,7 +73,7 @@ The area will also have a color binded to the infection rate(IR).
 
 ## Name
 
-Virus fighting
+Terminator
 
 ## Story
 
