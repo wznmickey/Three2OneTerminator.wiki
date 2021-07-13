@@ -110,8 +110,11 @@ Start working now. Stop infections. Do not let your citizen down.
 ### Milestone division
 
 In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do(Before 19 July). Then is `Game data-> Update CR`.(Before 20 July)
+
 In Alpha part, the other part of gaming and debug.(Before 22 July)
+
 In Beta part, mods and saving part and debug.(Before 25 July)
+
 In RC and Final part, debug.(Before the gameday & the start of summer break)
 
 ## Project Structure
