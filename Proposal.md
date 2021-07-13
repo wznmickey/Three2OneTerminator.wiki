@@ -109,13 +109,13 @@ Start working now. Stop infections. Do not let your citizen down.
 
 ### Milestone division
 
-In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do. Then is `Game data-> Update CR`.
-In Alpha part, the other part of gaming and debug.
-In Beta part, mods and saving part and debug.
-In RC and Final part, debug.
+In MVP, the `Start->Setup->Build new games->game running` , `Game data-> CP based part of update CPs -> update viewing` is the first to do(Before 19 July). Then is `Game data-> Update CR`.(Before 20 July)
+In Alpha part, the other part of gaming and debug.(Before 22 July)
+In Beta part, mods and saving part and debug.(Before 25 July)
+In RC and Final part, debug.(Before the gameday & the start of summer break)
 
 ## Project Structure
-
+### Code
 Msg is defined to transfer between each status above.
 
 In Model
@@ -145,6 +145,13 @@ In CPdata
 
 Because the continuous of three Upper letter may confuse the meaning of CP data, the d is in lower.
 
+### Asset
+#### Picture
+Area map: Use svg, several kbs
+#### Music
+No music.
+#### Text
+Default config file: several kbs.
 ## Risk Assesment
 ### File related features (mods,saves)
 - Risk: Not well used elm to complete file operation
